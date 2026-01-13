@@ -12,6 +12,7 @@ export default function WeatherWidget({ initialTemp = INITIAL_TEMPERATURE, unit 
 
   const currentTemp = unit === 'C' ? Math.round(toCelsius(tempF)) : tempF
 
+  
   const handleIncrement = () => {
     setTempF(prevTemp => prevTemp + TEMP_INCREMENT)
   }
@@ -21,7 +22,7 @@ export default function WeatherWidget({ initialTemp = INITIAL_TEMPERATURE, unit 
   }
 
   return (
-    <div className="weather-widget" style={{ padding: '10px' }}>
+    <div className="weather-widget" style={{ padding: '10px' }} data-component="WeatherWidget">
       <h3 className="weather-widget__title">Weather</h3>
       <div className="weather-widget__content">
         <p className="weather-widget__temp">
